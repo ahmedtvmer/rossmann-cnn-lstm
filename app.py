@@ -45,7 +45,7 @@ def forecast(store):
 demo = gr.Interface(
     fn=forecast,
     inputs=gr.Dropdown([int(s) for s in sales.columns], value=int(sales.columns[0]), label="Store"),
-    outputs=[gr.Plot(label="Forecast vs actual"), gr.Dataframe(label="Errors on open days")],
+    outputs=[gr.Plot(label="Forecast vs actual"), gr.Dataframe(label="Forecast Metrics (Open Days)")],
     title="Rossmann sales forecasting with hybrid CNN-LSTM",
     description="One-step-ahead forecasts on the test period (seed 42 models).",
 )
